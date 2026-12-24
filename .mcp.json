@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ulsp": {
+      "type": "stdio",
+      "command": "ulsp",
+      "args": ["serve", "--mcp"]
+    }
+  }
+}
